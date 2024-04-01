@@ -17,3 +17,11 @@ picotool save
 
 # SGP40
 Gas und Luftsensor
+
+# Nevermore
+
+https://book.cryd.de/books/klipper/page/youtube-nevermore-controller
+
+# Thonny
+Entwicklungsumgebung für Raspberry pico
+
