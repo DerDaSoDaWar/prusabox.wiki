@@ -22,6 +22,9 @@ Gas und Luftsensor
 
 https://book.cryd.de/books/klipper/page/youtube-nevermore-controller
 
+Meine Pins Pin 26 SDA
+           Pin 27 SCL
+
 # Thonny
 Entwicklungsumgebung für Raspberry pico
 
