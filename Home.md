@@ -10,3 +10,7 @@ Commands
 
 picotool load
 picotool save
+
+
+# SGP40
+Gas und Luftsensor
