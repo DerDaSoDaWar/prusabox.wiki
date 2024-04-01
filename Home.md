@@ -6,6 +6,9 @@
 download at
 https://formulae.brew.sh/formula/picotool
 
+Tutorial
+https://github.com/raspberrypi/picotool
+
 Commands
 
 picotool load
